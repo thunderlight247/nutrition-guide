@@ -5,7 +5,7 @@ import config from '../../../../sanity.config'
 
 export default function StudioPage() {
   return (
-    <div className="fixed inset-0 z-50 overflow-hidden bg-white">
+    <div className="fixed inset-0 z-[60] overflow-hidden bg-white">
       <NextStudio config={config} />
     </div>
   )
